@@ -1,0 +1,2 @@
+{"name":"Treino","short_name":"Treino","description":"Musculação e corrida, do zero","lang":"pt-BR","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#d62718","theme_color":"#d62718",
+"icons":[{"src":"icones/192.png","sizes":"192x192","type":"image/png"},{"src":"icones/512.png","sizes":"512x512","type":"image/png"},{"src":"icones/512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
